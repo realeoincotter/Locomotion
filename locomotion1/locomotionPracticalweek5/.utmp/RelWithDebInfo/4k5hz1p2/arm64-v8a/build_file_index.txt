@@ -1,0 +1,2 @@
+C:\Users\k00319579\Downloads\Locomotion\locomotion1\locomotionPracticalweek5\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\k00319579\Downloads\Locomotion\locomotion1\locomotionPracticalweek5\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

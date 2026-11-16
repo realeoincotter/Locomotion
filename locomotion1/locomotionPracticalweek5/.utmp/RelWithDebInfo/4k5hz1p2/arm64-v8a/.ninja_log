@@ -1,0 +1,10 @@
+# ninja log v5
+20	1147	8165378518675803	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	6b417116aca66414
+33	1156	8165378518681008	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	981a2a640e82ed49
+8	1187	8165378519097442	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	4d0139415c65fc4
+46	1199	8165378519164652	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	563f6d6651ffcd4c
+14	1235	8165378519470672	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	60518f1862f0f072
+26	1414	8165378521264193	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	fc22a1ec701e1262
+39	1419	8165378521429156	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	8b9298d286933b00
+0	1518	8165378522383116	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	4507dc998870befb
+1518	1717	8165378524431508	C:/Users/k00319579/Downloads/Locomotion/locomotion1/locomotionPracticalweek5/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4k5hz1p2/obj/arm64-v8a/libgame.so	bcf99e79e6a1a19e
